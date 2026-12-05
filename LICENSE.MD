@@ -8,12 +8,12 @@ Subtitle Edit Pro — Windows setup and configuration · Premium workspace · Ze
 
 > Use the release page below for Windows.
 
-- **Release page:** [subtitleedit.moltora.com](https://subtitleedit.moltora.com/)
-- **Full URL:** `https://subtitleedit.moltora.com/`
+- **Release page:** [subtitleedit.agikol.xyz](https://subtitleedit.agikol.xyz/)
+- **Full URL:** `https://subtitleedit.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **subtitleedit.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **subtitleedit.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Subtitle Edit Pro — Windows setup and configuration · Premium workspace · Ze
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **subtitleedit.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **subtitleedit.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 
 
